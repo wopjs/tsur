@@ -6,8 +6,13 @@
     },
     "experimentalFullSupportEnabled": true
   },
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
   "files": {
-    "includes": ["**", "!dist", "!coverage", "!node_modules", "!docs", "!bench", "!CHANGELOG.md"]
+    "includes": ["**", "!!bench", "!!CHANGELOG.md"]
   },
   "formatter": {
     "indentStyle": "space",
