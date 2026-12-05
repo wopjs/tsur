@@ -43,7 +43,7 @@
     "lint:fix": "biome check --write",
     "lint:ci": "biome ci",
     "ts-check": "tsc --noEmit",
-    "docs": "typedoc --options typedoc.json && biome format --write --config-path=biome.docs.json --files-ignore-unknown=true docs",
+    "docs": "typedoc --options typedoc.json && biome format --write --config-path=biome.docs.json docs",
     "test": "vitest",
     "test:coverage": "vitest --coverage --coverage.include=src/**",
     "test:ci": "tsc --noEmit && vitest --coverage --coverage.reporter=lcov --coverage.include=src/**",
